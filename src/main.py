@@ -1,10 +1,13 @@
 from datetime import date
+from utils import add, subtract
 
 NAME = "Sumiya Haider Risa"
 
 def main():
     print(f"Name: {NAME}")
     print(f"Today's date: {date.today()}")
+    print(f"add(5, 3) = {add(5, 3)}")
+    print(f"subtract(5, 3) = {subtract(5, 3)}")
 
 if __name__ == "__main__":
     main()
